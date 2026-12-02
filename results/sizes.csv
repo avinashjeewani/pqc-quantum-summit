@@ -1,0 +1,16 @@
+algorithm,family,public_key_bytes,secret_key_bytes,ciphertext_or_signature_bytes,nist_level,notes
+ML-KEM-512,ML-KEM,800,1632,768,1,ciphertext; shared secret 32 B
+ML-KEM-768,ML-KEM,1184,2400,1088,3,ciphertext; shared secret 32 B
+ML-KEM-1024,ML-KEM,1568,3168,1568,5,ciphertext; shared secret 32 B
+X25519,ECDH,32,32,32,n/a (not PQ),ciphertext = ephemeral public key (raw)
+ECDH-P256,ECDH,65,32,65,n/a (not PQ),uncompressed point; ciphertext = ephemeral public key; sk = raw scalar
+ML-DSA-44,ML-DSA,1312,2560,2420,2,max sig length; observed over 20 sigs: min 2420 max 2420
+ML-DSA-65,ML-DSA,1952,4032,3309,3,max sig length; observed over 20 sigs: min 3309 max 3309
+ML-DSA-87,ML-DSA,2592,4896,4627,5,max sig length; observed over 20 sigs: min 4627 max 4627
+Falcon-512,Falcon,897,1281,752,1,max sig length; observed over 20 sigs: min 651 max 659
+Falcon-padded-512,Falcon,897,1281,666,1,max sig length; observed over 20 sigs: min 666 max 666
+SLH_DSA_PURE_SHA2_128S,SLH-DSA,32,64,7856,1,max sig length; observed over 2 sigs: min 7856 max 7856
+SLH_DSA_PURE_SHA2_128F,SLH-DSA,32,64,17088,1,max sig length; observed over 2 sigs: min 17088 max 17088
+ECDSA-P256,ECDSA,65,32,64,n/a (not PQ),raw r||s; DER observed 70-72 B over 200 sigs
+Ed25519,EdDSA,32,32,64,n/a (not PQ),sk = 32-B seed (raw)
+HMAC-SHA256,MAC,0,32,32,n/a (symmetric),"shared symmetric key, no public key; tag length"

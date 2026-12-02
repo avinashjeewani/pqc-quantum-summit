@@ -1,0 +1,15 @@
+dataset,position,count,min,median,max
+QUT-ZSS-2023-GOOSE,1,30,0.001,1.552,16.181
+QUT-ZSS-2023-GOOSE,2,30,2.010,4.764,13.611
+QUT-ZSS-2023-GOOSE,3,30,16.094,17.270,26.124
+QUT-ZSS-2023-GOOSE,4,30,63.220,64.343,78.702
+QUT-ZSS-2023-GOOSE,5,30,255.837,256.392,266.817
+prakhariitd-IEC61850-Security-Analysis,1,7,2.463,3.548,4.412
+prakhariitd-IEC61850-Security-Analysis,2,7,4.006,4.990,8.023
+prakhariitd-IEC61850-Security-Analysis,3,7,7.917,8.295,16.184
+prakhariitd-IEC61850-Security-Analysis,4,3,31.977,32.077,32.259
+prakhariitd-IEC61850-Security-Analysis,5,3,63.777,63.873,63.986
+prakhariitd-IEC61850-Security-Analysis,6,3,127.985,128.006,128.059
+prakhariitd-IEC61850-Security-Analysis,7,3,256.023,256.036,256.050
+prakhariitd-IEC61850-Security-Analysis,8,3,499.745,499.935,500.001
+prakhariitd-IEC61850-Security-Analysis,9,1,999.957,999.957,999.957

@@ -1,0 +1,40 @@
+scope,metric,n,n_publishers,min,p05,median,mean,p95,max,synthetic
+ALL_REAL,frame_len_nofcs,9826,11,129.0,146.0,165.0,169.8,184.0,503.0,False
+ALL_REAL,frame_len_wire,9826,11,133.0,150.0,169.0,173.8,188.0,507.0,False
+ALL_REAL,l2_payload,9826,11,115.0,132.0,147.0,152.1,166.0,489.0,False
+ALL_REAL,apdu_tlv_bytes,9826,11,107.0,124.0,139.0,144.1,158.0,481.0,False
+PRIMARY(QUT-ZSS-2023),frame_len_nofcs,9172,3,164.0,164.0,165.0,170.8,184.0,184.0,False
+PRIMARY(QUT-ZSS-2023),frame_len_wire,9172,3,168.0,168.0,169.0,174.8,188.0,188.0,False
+PRIMARY(QUT-ZSS-2023),l2_payload,9172,3,146.0,146.0,147.0,152.8,166.0,166.0,False
+PRIMARY(QUT-ZSS-2023),apdu_tlv_bytes,9172,3,138.0,138.0,139.0,144.8,158.0,158.0,False
+Ahmadol92-iec61850-dataset,frame_len_nofcs,65,2,221.0,221.0,221.0,221.0,221.0,221.0,False
+Ahmadol92-iec61850-dataset,frame_len_wire,65,2,225.0,225.0,225.0,225.0,225.0,225.0,False
+Ahmadol92-iec61850-dataset,l2_payload,65,2,207.0,207.0,207.0,207.0,207.0,207.0,False
+Ahmadol92-iec61850-dataset,apdu_tlv_bytes,65,2,199.0,199.0,199.0,199.0,199.0,199.0,False
+DINA-icsnpp-iec61850-goose,frame_len_nofcs,8,1,158.0,158.0,158.5,158.5,159.0,159.0,False
+DINA-icsnpp-iec61850-goose,frame_len_wire,8,1,162.0,162.0,162.5,162.5,163.0,163.0,False
+DINA-icsnpp-iec61850-goose,l2_payload,8,1,144.0,144.0,144.5,144.5,145.0,145.0,False
+DINA-icsnpp-iec61850-goose,apdu_tlv_bytes,8,1,136.0,136.0,136.5,136.5,137.0,137.0,False
+QUT-ZSS-2023-GOOSE,frame_len_nofcs,9172,3,164.0,164.0,165.0,170.8,184.0,184.0,False
+QUT-ZSS-2023-GOOSE,frame_len_wire,9172,3,168.0,168.0,169.0,174.8,188.0,188.0,False
+QUT-ZSS-2023-GOOSE,l2_payload,9172,3,146.0,146.0,147.0,152.8,166.0,166.0,False
+QUT-ZSS-2023-GOOSE,apdu_tlv_bytes,9172,3,138.0,138.0,139.0,144.8,158.0,158.0,False
+mdehus-goose-IEC61850-scapy,frame_len_nofcs,16,2,367.0,367.0,435.0,435.0,503.0,503.0,False
+mdehus-goose-IEC61850-scapy,frame_len_wire,16,2,371.0,371.0,439.0,439.0,507.0,507.0,False
+mdehus-goose-IEC61850-scapy,l2_payload,16,2,353.0,353.0,421.0,421.0,489.0,489.0,False
+mdehus-goose-IEC61850-scapy,apdu_tlv_bytes,16,2,345.0,345.0,413.0,413.0,481.0,481.0,False
+prakhariitd-IEC61850-Security-Analysis,frame_len_nofcs,565,3,129.0,130.0,143.0,140.7,146.0,146.0,False
+prakhariitd-IEC61850-Security-Analysis,frame_len_wire,565,3,133.0,134.0,147.0,144.7,150.0,150.0,False
+prakhariitd-IEC61850-Security-Analysis,l2_payload,565,3,115.0,116.0,129.0,126.7,132.0,132.0,False
+prakhariitd-IEC61850-Security-Analysis,apdu_tlv_bytes,565,3,107.0,108.0,121.0,118.7,124.0,124.0,False
+Ahmadol92-iec61850-dataset | SIPVI3p1_OperationalValues/LLN0$GO$Control_DataSet_3 @00:30:a7:00:00:04,frame_len_nofcs,33,1,221.0,221.0,221.0,221.0,221.0,221.0,False
+Ahmadol92-iec61850-dataset | SIPVI3p1_OperationalValues/LLN0$GO$Control_DataSet_3 @b4:b1:5a:0a:b4:01,frame_len_nofcs,32,1,221.0,221.0,221.0,221.0,221.0,221.0,False
+DINA-icsnpp-iec61850-goose | GEDeviceF650/LLN0$GO$gcb01 @00:a0:f4:08:2f:77,frame_len_nofcs,8,1,158.0,158.0,158.5,158.5,159.0,159.0,False
+QUT-ZSS-2023-GOOSE | QUTZS_FDRPIOC/LLN0$GO$gcb_1 @20:17:01:16:f0:11,frame_len_nofcs,3097,1,183.0,183.0,183.0,183.2,184.0,184.0,False
+QUT-ZSS-2023-GOOSE | QUTZS_XFMR1PIOC/LLN0$GO$gcb_1 @20:17:01:16:f0:23,frame_len_nofcs,3038,1,164.0,164.0,164.0,164.4,165.0,165.0,False
+QUT-ZSS-2023-GOOSE | QUTZS_XFMR2PIOC/LLN0$GO$gcb_1 @20:17:01:16:f0:32,frame_len_nofcs,3037,1,164.0,164.0,164.0,164.4,165.0,165.0,False
+mdehus-goose-IEC61850-scapy | SEL_2411_1CFG/LLN0$GO$NewGOOSEMessage1 @00:30:a7:00:47:d0,frame_len_nofcs,8,1,503.0,503.0,503.0,503.0,503.0,503.0,False
+mdehus-goose-IEC61850-scapy | SEL_351_1CFG/LLN0$GO$NewGOOSEMessage @00:30:a7:01:b3:16,frame_len_nofcs,8,1,367.0,367.0,367.0,367.0,367.0,367.0,False
+prakhariitd-IEC61850-Security-Analysis | GTNET1CTRL/LLN0$GO$Gcb01 @70:b3:d5:54:22:3f,frame_len_nofcs,141,1,129.0,129.0,131.0,130.4,131.0,131.0,False
+prakhariitd-IEC61850-Security-Analysis | SEL_451_1CFG/LLN0$GO$GPub01 @00:30:a7:17:24:a4,frame_len_nofcs,215,1,141.0,142.0,143.0,142.6,143.0,143.0,False
+prakhariitd-IEC61850-Security-Analysis | SEL_451_1CFG/LLN0$GO$HILLoopTestG @00:30:a7:17:24:a4,frame_len_nofcs,209,1,144.0,145.0,146.0,145.6,146.0,146.0,False

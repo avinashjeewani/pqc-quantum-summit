@@ -1,0 +1,42 @@
+{
+  "_comment": "Capture manifest. Paths are relative to frames/data/. 'role' controls use: primary = included in headline GOOSE stats; secondary = included in all-sources stats; dnp3 = DNP3 analysis; dnp3_malformed = parsed but reported separately. Duplicate files (same sha256) are listed once.",
+  "goose": [
+    {"dataset": "QUT-ZSS-2023-GOOSE", "role": "primary",
+     "url": "https://github.com/CSCRC-SCREED/QUT-ZSS-2023-GOOSE",
+     "license": "GPL-3.0 (per .dataherb/metadata.yml)",
+     "provenance": "Software simulation testbed (MATLAB/Simulink primary plant + software IEDs), benign-behaviour-only scenarios 0 (fault-free) and 101-110 (short-circuit faults with protection trips); primary (non-redundant) capture per scenario",
+     "files": ["QUT-ZSS-2023-GOOSE/benign_0.pcapng", "QUT-ZSS-2023-GOOSE/benign_101.pcapng", "QUT-ZSS-2023-GOOSE/benign_102.pcapng", "QUT-ZSS-2023-GOOSE/benign_103.pcapng", "QUT-ZSS-2023-GOOSE/benign_104.pcapng", "QUT-ZSS-2023-GOOSE/benign_105.pcapng", "QUT-ZSS-2023-GOOSE/benign_106.pcapng", "QUT-ZSS-2023-GOOSE/benign_107.pcapng", "QUT-ZSS-2023-GOOSE/benign_108.pcapng", "QUT-ZSS-2023-GOOSE/benign_109.pcapng", "QUT-ZSS-2023-GOOSE/benign_110.pcapng"]},
+    {"dataset": "prakhariitd-IEC61850-Security-Analysis", "role": "secondary",
+     "url": "https://github.com/prakhariitd/IEC61850-Security-Analysis",
+     "license": "none stated in repo",
+     "provenance": "GOOSE testbed captures from a security-analysis project (SEL-451 relay gocbRef seen); may include attack/injected traffic",
+     "files": ["prakhariitd-61850/wireshark3.pcap", "prakhariitd-61850/wireshark4.pcap"]},
+    {"dataset": "Ahmadol92-iec61850-dataset", "role": "secondary",
+     "url": "https://github.com/Ahmadol92/iec61850-dataset",
+     "license": "none stated in repo",
+     "provenance": "Baseline GOOSE trace, supplementary material for 'Risk-Observability Mismatch in an IEC 61850 Digital Substation' (Git LFS object fetched via media.githubusercontent.com, sha256 verified against LFS pointer)",
+     "files": ["Ahmadol92-iec61850/Baseline_goose_traffic.pcap"]},
+    {"dataset": "mdehus-goose-IEC61850-scapy", "role": "secondary",
+     "url": "https://github.com/mdehus/goose-IEC61850-scapy",
+     "license": "GPL-2.0",
+     "provenance": "Sample capture from Dehus et al. GOOSE attack demo (IEEE SmartGridComm 2012 workshop)",
+     "files": ["mdehus-goose-scapy/wireshark2.pcap"]},
+    {"dataset": "DINA-icsnpp-iec61850-goose", "role": "secondary",
+     "url": "https://github.com/DINA-community/icsnpp-iec61850-goose",
+     "license": "BSD-3-Clause",
+     "provenance": "Parser unit-test trace (8 frames)",
+     "files": ["DINA-icsnpp-goose/GOOSE.pcap"]}
+  ],
+  "dnp3": [
+    {"dataset": "automayt-ICS-pcap (DNP3 folder; digitalbond + others)", "role": "dnp3",
+     "url": "https://github.com/automayt/ICS-pcap",
+     "license": "none stated; README credits digitalbond, 4SICS/netresec, Wireshark SampleCaptures, others",
+     "provenance": "Small lab/sample DNP3 captures (Git LFS objects fetched via media.githubusercontent.com, sha256 verified)",
+     "files": ["ICS-pcap/raw/DNP3_DNP3-TestDataPart1_DNP3-TestDataPart1.pcap", "ICS-pcap/raw/DNP3_DNP3-TestDataPart2_DNP3-TestDataPart2.pcap", "ICS-pcap/raw/DNP3_DNP3-Read_DNP3-Read.pcap", "ICS-pcap/raw/DNP3_DNP3-ReadRequest_DNP3-ReadRequest.pcap", "ICS-pcap/raw/DNP3_DNP3-RequestLink_DNP3-RequestLink.pcap", "ICS-pcap/raw/DNP3_DNP3-RequestLinkStatus_DNP3-RequestLinkStatus.pcap", "ICS-pcap/raw/DNP3_DNP3-SelectOperate_DNP3-SelectOperate.pcap", "ICS-pcap/raw/DNP3_DNP3-SelectOperateRequest_DNP3-SelectOperateRequest.pcap", "ICS-pcap/raw/DNP3_DNP3-Write_DNP3-Write.pcap", "ICS-pcap/raw/DNP3_DNP3-WriteRequest_DNP3-WriteRequest.pcap"]},
+    {"dataset": "automayt-ICS-pcap DNP3-Malformed", "role": "dnp3_malformed",
+     "url": "https://github.com/automayt/ICS-pcap",
+     "license": "none stated",
+     "provenance": "Deliberately malformed DNP3 (fuzzing-style); reported separately, excluded from headline DNP3 stats",
+     "files": ["ICS-pcap/raw/DNP3_DNP3-Malformed_DNP3-Malformed.pcap"]}
+  ]
+}

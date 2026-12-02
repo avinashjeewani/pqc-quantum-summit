@@ -1,0 +1,9 @@
+scope,metric,n,min,p05,median,mean,p95,max,synthetic
+DNP3 lab captures (excl. malformed),eth_frame_len,129,64.0,69.0,72.0,80.6,143.0,147.0,False
+DNP3 lab captures (excl. malformed),ip_total_len,129,50.0,55.0,58.0,66.6,129.0,133.0,False
+DNP3 lab captures (excl. malformed),l4_payload_len,129,10.0,10.0,17.0,25.9,89.0,93.0,False
+DNP3 lab captures (excl. malformed),dnp3_link_frames,129,0.0,1.0,1.0,1.0,1.0,1.0,False
+DNP3-Malformed only,eth_frame_len,198,88.0,88.0,89.0,90.6,91.0,349.0,False
+DNP3-Malformed only,ip_total_len,198,74.0,74.0,75.0,76.6,77.0,335.0,False
+DNP3-Malformed only,l4_payload_len,198,34.0,34.0,35.0,36.6,37.0,295.0,False
+DNP3-Malformed only,dnp3_link_frames,198,0.0,1.0,1.0,1.0,1.0,1.0,False

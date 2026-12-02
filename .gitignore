@@ -1,0 +1,13 @@
+# liboqs sources and build (rebuilt locally, see bench/README.md)
+bench/src/
+bench/oqs-install/
+
+# downloaded packet captures (not redistributed, see README.md)
+frames/data/
+
+# per-frame outputs regenerated from the captures
+results/frames_goose.csv
+results/frames_dnp3.csv
+
+__pycache__/
+*.pyc
