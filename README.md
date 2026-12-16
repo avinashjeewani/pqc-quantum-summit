@@ -23,9 +23,18 @@ The takeaway: per-frame authentication in current standards is already symmetric
 
 ```
 bench/      Micro-benchmark of 15 PQC and classical primitives (liboqs 0.16, Python bindings)
+m4/         Cortex-M4 benchmarks on an STM32F4 Discovery board (pqm4, as a submodule)
 frames/     GOOSE / DNP3 frame-size, overflow and burst-rate analysis on public captures
 results/    Summary CSVs behind every number on the poster
 docs/       budgets.md: sourced timing budgets, protocol details and related work
+```
+
+Algorithm implementations are not written here: post-quantum schemes come from liboqs 0.16.0 (server benchmarks) and pqm4 (Cortex-M4, `m4/pqm4`), and classical schemes from OpenSSL via the Python `cryptography` package. This repository contains the benchmark harnesses, the frame analysis and the results.
+
+Clone with submodules:
+
+```bash
+git clone --recursive https://github.com/avinashjeewani/pqc-quantum-summit
 ```
 
 ## Reproduce
@@ -35,6 +44,12 @@ docs/       budgets.md: sourced timing budgets, protocol details and related wor
 ```bash
 # build liboqs 0.16.0 + liboqs-python 0.16.0.2 into bench/oqs-install, then:
 bench/run_all.sh        # -> results/sizes.csv, bench.csv, bench_summary.csv
+```
+
+**Cortex-M4** (see `m4/README.md` for tools and wiring):
+
+```bash
+m4/run_m4.sh /dev/cu.usbserial-0001 10   # -> results/m4_benchmarks.csv, m4_benchmarks.md
 ```
 
 **Frame analysis** (see `frames/README.md`):
